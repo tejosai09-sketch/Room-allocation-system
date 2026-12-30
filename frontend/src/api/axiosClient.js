@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { STORAGE_KEYS } from '../utils/constants';
 
-const rawBaseUrl = import.meta.env.VITE_API_BASE_URL || 'https://room-allocation-system-1wri.onrender.com/';
+const rawBaseUrl = import.meta.env.VITE_API_BASE_URL || 'https://room-allocation-system-1wri.onrender.com/api';
 export const API_BASE_URL = rawBaseUrl.replace(/\/+$/, '');
 
 let onUnauthorizedCallback = null;
